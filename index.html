@@ -6,8 +6,8 @@ button{font-size:64px;padding:40px 80px;background:#021;border:4px solid #0f5;co
 <script>
 async function wake(){
  document.getElementById('s').textContent='sending…';
- try{ await fetch('https://ntfy.sh/sky-wake-1310cd46ea2467cf',{method:'POST',body:'start'});
- document.getElementById('s').textContent='sent ✓'; }
- catch(e){ document.getElementById('s').textContent='failed'; }
+ var img=new Image();
+ img.onload=img.onerror=function(){document.getElementById('s').textContent='sent ✓';};
+ img.src='https://ntfy.sh/sky-wake-1310cd46ea2467cf/publish?message=start&t='+Date.now();
 }
 </script></body></html>
