@@ -6,6 +6,6 @@ button{font-size:64px;padding:40px 80px;background:#021;border:4px solid #0f5;co
 <script>
 async function wake(){
  document.getElementById('s').textContent='sending…';
- fetch('https://ntfy.sh/sky-wake-1310cd46ea2467cf/publish?message=start',{mode:'no-cors'}).then(function(){document.getElementById('s').textContent='sent ✓';}).catch(function(){document.getElementById('s').textContent='failed';});
+ fetch('https://ntfy.envs.net/sky-wake-1310cd46ea2467cf/publish?message=start',{mode:'no-cors'}).then(function(){document.getElementById('s').textContent='sent ✓';}).catch(function(){document.getElementById('s').textContent='failed';});
 }
 </script></body></html>
